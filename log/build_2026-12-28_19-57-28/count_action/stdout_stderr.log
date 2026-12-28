@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/count_action/count_action.egg-info
+writing ../../build/count_action/count_action.egg-info/PKG-INFO
+writing dependency_links to ../../build/count_action/count_action.egg-info/dependency_links.txt
+writing entry points to ../../build/count_action/count_action.egg-info/entry_points.txt
+writing requirements to ../../build/count_action/count_action.egg-info/requires.txt
+writing top-level names to ../../build/count_action/count_action.egg-info/top_level.txt
+writing manifest file '../../build/count_action/count_action.egg-info/SOURCES.txt'
+reading manifest file '../../build/count_action/count_action.egg-info/SOURCES.txt'
+writing manifest file '../../build/count_action/count_action.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/caoyuxin/ros2_final/build/count_action/build
+creating /home/caoyuxin/ros2_final/build/count_action/build/lib
+creating /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action
+copying count_action/count_client.py -> /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action
+copying count_action/count_server.py -> /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action
+copying count_action/__init__.py -> /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action
+running install
+running install_lib
+creating /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action
+copying /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action/count_client.py -> /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action
+copying /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action/count_server.py -> /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action
+copying /home/caoyuxin/ros2_final/build/count_action/build/lib/count_action/__init__.py -> /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action
+byte-compiling /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action/count_client.py to count_client.cpython-310.pyc
+byte-compiling /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action/count_server.py to count_server.cpython-310.pyc
+byte-compiling /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/caoyuxin/ros2_final/install/count_action/share/ament_index
+creating /home/caoyuxin/ros2_final/install/count_action/share/ament_index/resource_index
+creating /home/caoyuxin/ros2_final/install/count_action/share/ament_index/resource_index/packages
+copying resource/count_action -> /home/caoyuxin/ros2_final/install/count_action/share/ament_index/resource_index/packages
+copying package.xml -> /home/caoyuxin/ros2_final/install/count_action/share/count_action
+running install_egg_info
+Copying ../../build/count_action/count_action.egg-info to /home/caoyuxin/ros2_final/install/count_action/lib/python3.10/site-packages/count_action-0.0.0-py3.10.egg-info
+running install_scripts
+Installing count_client script to /home/caoyuxin/ros2_final/install/count_action/lib/count_action
+Installing count_server script to /home/caoyuxin/ros2_final/install/count_action/lib/count_action
+writing list of installed files to '/home/caoyuxin/ros2_final/build/count_action/install.log'

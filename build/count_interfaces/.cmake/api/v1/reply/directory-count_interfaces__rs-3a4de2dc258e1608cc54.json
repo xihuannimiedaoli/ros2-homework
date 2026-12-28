@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "count_interfaces__rs",
+		"source" : "/home/caoyuxin/ros2_final/build/count_interfaces/count_interfaces__rs"
+	}
+}

@@ -1,0 +1,240 @@
+[0.008s] Invoking command in '/home/caoyuxin/ros2_final/build/count_interfaces': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake /home/caoyuxin/ros2_final/src/count_interfaces -DCMAKE_INSTALL_PREFIX=/home/caoyuxin/ros2_final/install/count_interfaces
+[0.072s] -- The C compiler identification is GNU 11.4.0
+[0.112s] -- The CXX compiler identification is GNU 11.4.0
+[0.117s] -- Detecting C compiler ABI info
+[0.168s] -- Detecting C compiler ABI info - done
+[0.173s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.173s] -- Detecting C compile features
+[0.173s] -- Detecting C compile features - done
+[0.175s] -- Detecting CXX compiler ABI info
+[0.235s] -- Detecting CXX compiler ABI info - done
+[0.238s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.238s] -- Detecting CXX compile features
+[0.238s] -- Detecting CXX compile features - done
+[0.240s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.335s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.404s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.409s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.416s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.455s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.683s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.802s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.951s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.968s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.969s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.986s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.987s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.987s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.987s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.002s] -- Found PythonExtra: .so  
+[1.078s] -- Configuring done
+[1.097s] -- Generating done
+[1.103s] -- Build files have been written to: /home/caoyuxin/ros2_final/build/count_interfaces
+[1.108s] Invoked command in '/home/caoyuxin/ros2_final/build/count_interfaces' returned '0': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake /home/caoyuxin/ros2_final/src/count_interfaces -DCMAKE_INSTALL_PREFIX=/home/caoyuxin/ros2_final/install/count_interfaces
+[1.110s] Invoking command in '/home/caoyuxin/ros2_final/build/count_interfaces': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake --build /home/caoyuxin/ros2_final/build/count_interfaces -- -j2 -l2
+[1.144s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.154s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.377s] [  6%] Built target count_interfaces__cpp
+[1.379s] [  9%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_generator_c.dir/rosidl_generator_c/count_interfaces/action/detail/count_up__functions.c.o[0m
+[1.396s] [ 12%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.485s] [ 15%] [32m[1mLinking C shared library libcount_interfaces__rosidl_generator_c.so[0m
+[1.513s] [ 15%] Built target count_interfaces__rosidl_generator_c
+[1.523s] [ 18%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.539s] [ 18%] Built target count_interfaces__rs
+[1.550s] [ 21%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.706s] [ 25%] [32mBuilding CXX object CMakeFiles/count_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/count_interfaces/action/detail/count_up__type_support.cpp.o[0m
+[1.713s] [ 28%] [32mBuilding CXX object CMakeFiles/count_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/count_interfaces/action/detail/dds_fastrtps/count_up__type_support.cpp.o[0m
+[2.012s] [ 31%] [32m[1mLinking CXX shared library libcount_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.025s] [ 34%] [32m[1mLinking CXX shared library libcount_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.072s] [ 34%] Built target count_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.080s] [ 34%] Built target count_interfaces__rosidl_typesupport_introspection_cpp
+[2.089s] [ 37%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.092s] [ 37%] Built target ament_cmake_python_copy_count_interfaces
+[2.099s] [ 40%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.224s] [ 43%] [32mBuilding CXX object CMakeFiles/count_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/count_interfaces/action/count_up__type_support.cpp.o[0m
+[2.282s] [ 46%] [32mBuilding CXX object CMakeFiles/count_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/count_interfaces/action/detail/count_up__type_support_c.cpp.o[0m
+[2.468s] [ 50%] [32m[1mLinking CXX shared library libcount_interfaces__rosidl_typesupport_cpp.so[0m
+[2.493s] [ 53%] [32m[1mLinking CXX shared library libcount_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.502s] [ 53%] Built target count_interfaces__rosidl_typesupport_cpp
+[2.510s] [ 56%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[2.551s] [ 56%] Built target count_interfaces__rosidl_typesupport_fastrtps_c
+[2.560s] [ 59%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.690s] [ 62%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/count_interfaces/action/detail/count_up__type_support.c.o[0m
+[2.693s] [ 65%] [32mBuilding CXX object CMakeFiles/count_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/count_interfaces/action/count_up__type_support.cpp.o[0m
+[2.723s] [ 68%] [32m[1mLinking C shared library libcount_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.724s] [ 71%] [32m[1mLinking CXX shared library libcount_interfaces__rosidl_typesupport_c.so[0m
+[2.752s] [ 71%] Built target count_interfaces__rosidl_typesupport_introspection_c
+[2.757s] [ 71%] Built target count_interfaces__rosidl_typesupport_c
+[2.771s] [ 71%] Built target count_interfaces
+[2.785s] [ 75%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.871s] running egg_info
+[2.872s] creating count_interfaces.egg-info
+[2.872s] writing count_interfaces.egg-info/PKG-INFO
+[2.872s] writing dependency_links to count_interfaces.egg-info/dependency_links.txt
+[2.872s] writing top-level names to count_interfaces.egg-info/top_level.txt
+[2.873s] writing manifest file 'count_interfaces.egg-info/SOURCES.txt'
+[2.873s] reading manifest file 'count_interfaces.egg-info/SOURCES.txt'
+[2.874s] writing manifest file 'count_interfaces.egg-info/SOURCES.txt'
+[2.893s] [ 75%] Built target ament_cmake_python_build_count_interfaces_egg
+[3.104s] [ 75%] Built target count_interfaces__py
+[3.118s] [ 78%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_generator_py.dir/rosidl_generator_py/count_interfaces/action/_count_up_s.c.o[0m
+[3.216s] [ 81%] [32m[1mLinking C shared library rosidl_generator_py/count_interfaces/libcount_interfaces__rosidl_generator_py.so[0m
+[3.250s] [ 81%] Built target count_interfaces__rosidl_generator_py
+[3.266s] [ 87%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.267s] [ 87%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.332s] [ 90%] [32m[1mLinking C shared library rosidl_generator_py/count_interfaces/count_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.334s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/count_interfaces/count_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.362s] [ 93%] Built target count_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.365s] [ 93%] Built target count_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.376s] [ 96%] [32mBuilding C object CMakeFiles/count_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.450s] [100%] [32m[1mLinking C shared library rosidl_generator_py/count_interfaces/count_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.480s] [100%] Built target count_interfaces__rosidl_typesupport_c__pyext
+[3.492s] Invoked command in '/home/caoyuxin/ros2_final/build/count_interfaces' returned '0': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake --build /home/caoyuxin/ros2_final/build/count_interfaces -- -j2 -l2
+[3.498s] Invoking command in '/home/caoyuxin/ros2_final/build/count_interfaces': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake --install /home/caoyuxin/ros2_final/build/count_interfaces
+[3.504s] -- Install configuration: ""
+[3.504s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/ament_index/resource_index/rosidl_interfaces/count_interfaces
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__struct.h
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__type_support.h
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__functions.h
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__functions.c
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/count_up.h
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/library_path.sh
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/library_path.dsv
+[3.505s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_generator_c.so
+[3.505s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_generator_c.so" to ""
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__rosidl_typesupport_fastrtps_c.h
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_fastrtps_c.so
+[3.506s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__type_support.c
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__rosidl_typesupport_introspection_c.h
+[3.506s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_introspection_c.so
+[3.506s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[3.506s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_c.so
+[3.507s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_c.so" to ""
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__builder.hpp
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__type_support.hpp
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__traits.hpp
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__struct.hpp
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/count_up.hpp
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__rosidl_typesupport_fastrtps_cpp.hpp
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/dds_fastrtps
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.507s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[3.507s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.507s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces
+[3.508s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action
+[3.508s] -- Up-to-date: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__type_support.cpp
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/include/count_interfaces/count_interfaces/action/detail/count_up__rosidl_typesupport_introspection_cpp.hpp
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_introspection_cpp.so
+[3.508s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_cpp.so
+[3.508s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_typesupport_cpp.so" to ""
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/pythonpath.sh
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/pythonpath.dsv
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces-0.0.0-py3.10.egg-info
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[3.508s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_c.c
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/_count_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/libcount_interfaces__rosidl_generator_py.so
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action/_count_up.py
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action/_count_up_s.c
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action/__init__.py
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.509s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/__init__.py
+[3.532s] Listing '/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces'...
+[3.532s] Compiling '/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/__init__.py'...
+[3.533s] Listing '/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action'...
+[3.533s] Compiling '/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action/__init__.py'...
+[3.533s] Compiling '/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/action/_count_up.py'...
+[3.536s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.536s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.536s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.536s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.536s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.537s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/local/lib/python3.10/dist-packages/count_interfaces/count_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_generator_py.so
+[3.537s] -- Set runtime path of "/home/caoyuxin/ros2_final/install/count_interfaces/lib/libcount_interfaces__rosidl_generator_py.so" to ""
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/src
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/src/action.rs
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/src/lib.rs
+[3.537s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/src/action
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/src/action/rmw.rs
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/Cargo.toml
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/rust/build.rs
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/action/CountUp.idl
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/action/CountUp.action
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/ament_index/resource_index/package_run_dependencies/count_interfaces
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/ament_index/resource_index/parent_prefix_path/count_interfaces
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/ament_prefix_path.sh
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/ament_prefix_path.dsv
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/path.sh
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/environment/path.dsv
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/local_setup.bash
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/local_setup.sh
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/local_setup.zsh
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/local_setup.dsv
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/package.dsv
+[3.538s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/ament_index/resource_index/packages/count_interfaces
+[3.539s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_generator_cExport.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_generator_cExport-noconfig.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_cExport.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_generator_cppExport.cmake
+[3.540s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.541s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.541s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[3.541s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.541s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_cppExport.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_generator_pyExport.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/export_count_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/rosidl_cmake-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfacesConfig.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/cmake/count_interfacesConfig-version.cmake
+[3.543s] -- Installing: /home/caoyuxin/ros2_final/install/count_interfaces/share/count_interfaces/package.xml
+[3.544s] Invoked command in '/home/caoyuxin/ros2_final/build/count_interfaces' returned '0': CMAKE_PREFIX_PATH=/home/caoyuxin/ros2_final/install/topic_add:/opt/ros/humble /usr/bin/cmake --install /home/caoyuxin/ros2_final/build/count_interfaces

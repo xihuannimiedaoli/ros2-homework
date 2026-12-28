@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from count_interfaces/action/CountUp.action
+// generated code does not contain a copyright notice
+
+
+module count_interfaces {
+  module action {
+    struct CountUp_Goal {
+      int32 target;
+    };
+    struct CountUp_Result {
+      int32 final_count;
+    };
+    struct CountUp_Feedback {
+      int32 current_count;
+    };
+  };
+};

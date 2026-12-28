@@ -1,0 +1,26 @@
+[0.288s] Invoking command in '/home/caoyuxin/ros2_final/src/topic_add': PYTHONPATH=/home/caoyuxin/ros2_final/build/topic_add/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/topic_add build --build-base /home/caoyuxin/ros2_final/build/topic_add/build install --record /home/caoyuxin/ros2_final/build/topic_add/install.log --install-scripts $base/lib/topic_add --single-version-externally-managed install_data
+[0.396s] running egg_info
+[0.396s] writing ../../build/topic_add/topic_add.egg-info/PKG-INFO
+[0.396s] writing dependency_links to ../../build/topic_add/topic_add.egg-info/dependency_links.txt
+[0.396s] writing entry points to ../../build/topic_add/topic_add.egg-info/entry_points.txt
+[0.396s] writing requirements to ../../build/topic_add/topic_add.egg-info/requires.txt
+[0.396s] writing top-level names to ../../build/topic_add/topic_add.egg-info/top_level.txt
+[0.397s] reading manifest file '../../build/topic_add/topic_add.egg-info/SOURCES.txt'
+[0.397s] writing manifest file '../../build/topic_add/topic_add.egg-info/SOURCES.txt'
+[0.398s] running build
+[0.398s] running build_py
+[0.398s] copying topic_add/add_sub.py -> /home/caoyuxin/ros2_final/build/topic_add/build/lib/topic_add
+[0.398s] running install
+[0.398s] running install_lib
+[0.398s] copying /home/caoyuxin/ros2_final/build/topic_add/build/lib/topic_add/add_sub.py -> /home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages/topic_add
+[0.399s] byte-compiling /home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages/topic_add/add_sub.py to add_sub.cpython-310.pyc
+[0.399s] running install_data
+[0.399s] running install_egg_info
+[0.400s] removing '/home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages/topic_add-0.0.0-py3.10.egg-info' (and everything under it)
+[0.400s] Copying ../../build/topic_add/topic_add.egg-info to /home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages/topic_add-0.0.0-py3.10.egg-info
+[0.400s] running install_scripts
+[0.414s] Installing num_add script to /home/caoyuxin/ros2_final/install/topic_add/lib/topic_add
+[0.414s] Installing num_print script to /home/caoyuxin/ros2_final/install/topic_add/lib/topic_add
+[0.414s] Installing num_publisher script to /home/caoyuxin/ros2_final/install/topic_add/lib/topic_add
+[0.415s] writing list of installed files to '/home/caoyuxin/ros2_final/build/topic_add/install.log'
+[0.427s] Invoked command in '/home/caoyuxin/ros2_final/src/topic_add' returned '0': PYTHONPATH=/home/caoyuxin/ros2_final/build/topic_add/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/caoyuxin/ros2_final/install/topic_add/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/topic_add build --build-base /home/caoyuxin/ros2_final/build/topic_add/build install --record /home/caoyuxin/ros2_final/build/topic_add/install.log --install-scripts $base/lib/topic_add --single-version-externally-managed install_data

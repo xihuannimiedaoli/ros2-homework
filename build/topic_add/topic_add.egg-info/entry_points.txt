@@ -1,0 +1,5 @@
+[console_scripts]
+num_add = topic_add.add_sub:main
+num_print = topic_add.print_sub:main
+num_publisher = topic_add.publisher:main
+
