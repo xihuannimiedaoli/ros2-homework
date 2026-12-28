@@ -1,4 +1,0 @@
-[console_scripts]
-count_client = count_action.count_client:main
-count_server = count_action.count_server:main
-
